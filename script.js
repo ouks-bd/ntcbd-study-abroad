@@ -81,7 +81,7 @@
   /* ---------- Application form ---------- */
   // 1) Create a form at https://formspree.io (free) and paste your endpoint below.
   // 2) OR swap in EmailJS — see README.md for the alternative.
-  var FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+  var FORMSPREE_ENDPOINT = "https://formspree.io/f/xreneyjb";
 
   var form = document.getElementById("applyForm");
   var statusEl = document.getElementById("formStatus");
