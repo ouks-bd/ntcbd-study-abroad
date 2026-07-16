@@ -122,11 +122,11 @@
             form.reset();
             setStatus("Thanks! We'll reach out within 24 hours.", "ok");
           } else {
-            setStatus("Something went wrong. Please email noortc.dhakabd@gmail.com.", "err");
+            setStatus("Something went wrong. Please email obyed.oss@gmail.com.", "err");
           }
         })
         .catch(function () {
-          setStatus("Network error. Please email noortc.dhakabd@gmail.com.", "err");
+          setStatus("Network error. Please email obyed.oss@gmail.com.", "err");
         })
         .finally(function () {
           submitBtn.disabled = false;
